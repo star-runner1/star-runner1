@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://star-runner1.github.io/star-runner1/wall-art/sitemap.xml
