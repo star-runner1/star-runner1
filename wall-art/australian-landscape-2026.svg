@@ -1,0 +1,9 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='1000' viewBox='0 0 800 1000'>
+<rect width='800' height='1000' fill='#f4e3c1'/>
+<circle cx='600' cy='260' r='90' fill='#e8912d'/>
+<path d='M0 620 L200 500 L380 600 L560 470 L800 610 L800 1000 L0 1000 Z' fill='#8a6a4a'/>
+<path d='M0 760 L260 680 L520 760 L800 690 L800 1000 L0 1000 Z' fill='#4f7a57'/>
+<rect x='0' y='900' width='800' height='100' fill='#2f4f3a'/>
+<text x='400' y='120' font-family='Georgia, serif' font-size='56' text-anchor='middle' fill='#3b2f22'>Australian Landscape</text>
+<text x='400' y='185' font-family='Georgia, serif' font-size='30' text-anchor='middle' fill='#3b2f22'>Printable wall art 2026</text>
+</svg>
