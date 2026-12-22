@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='1600' viewBox='0 0 1200 1600'>
+<rect width='1200' height='1600' fill='#ffffff'/>
+<text x='600' y='110' font-family='Georgia, serif' font-size='72' text-anchor='middle' fill='#222'>2027 Year Goals</text>
+<text x='80' y='200' font-family='Georgia, serif' font-size='36' fill='#222'>January</text><line x1='300' y1='240' x2='1120' y2='240' stroke='#999' stroke-width='2'/>
+<text x='80' y='310' font-family='Georgia, serif' font-size='36' fill='#222'>February</text><line x1='300' y1='350' x2='1120' y2='350' stroke='#999' stroke-width='2'/>
+<text x='80' y='420' font-family='Georgia, serif' font-size='36' fill='#222'>March</text><line x1='300' y1='460' x2='1120' y2='460' stroke='#999' stroke-width='2'/>
+<text x='80' y='530' font-family='Georgia, serif' font-size='36' fill='#222'>April</text><line x1='300' y1='570' x2='1120' y2='570' stroke='#999' stroke-width='2'/>
+<text x='80' y='640' font-family='Georgia, serif' font-size='36' fill='#222'>May</text><line x1='300' y1='680' x2='1120' y2='680' stroke='#999' stroke-width='2'/>
+<text x='80' y='750' font-family='Georgia, serif' font-size='36' fill='#222'>June</text><line x1='300' y1='790' x2='1120' y2='790' stroke='#999' stroke-width='2'/>
+<text x='80' y='860' font-family='Georgia, serif' font-size='36' fill='#222'>July</text><line x1='300' y1='900' x2='1120' y2='900' stroke='#999' stroke-width='2'/>
+<text x='80' y='970' font-family='Georgia, serif' font-size='36' fill='#222'>August</text><line x1='300' y1='1010' x2='1120' y2='1010' stroke='#999' stroke-width='2'/>
+<text x='80' y='1080' font-family='Georgia, serif' font-size='36' fill='#222'>September</text><line x1='300' y1='1120' x2='1120' y2='1120' stroke='#999' stroke-width='2'/>
+<text x='80' y='1190' font-family='Georgia, serif' font-size='36' fill='#222'>October</text><line x1='300' y1='1230' x2='1120' y2='1230' stroke='#999' stroke-width='2'/>
+<text x='80' y='1300' font-family='Georgia, serif' font-size='36' fill='#222'>November</text><line x1='300' y1='1340' x2='1120' y2='1340' stroke='#999' stroke-width='2'/>
+<text x='80' y='1410' font-family='Georgia, serif' font-size='36' fill='#222'>December</text><line x1='300' y1='1450' x2='1120' y2='1450' stroke='#999' stroke-width='2'/>
+<text x='80' y='1520' font-family='Georgia, serif' font-size='28' fill='#555'>Notes</text><line x1='80' y1='1560' x2='1120' y2='1560' stroke='#999' stroke-width='2'/>
+</svg>
