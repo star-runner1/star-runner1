@@ -1,9 +1,11 @@
-# Dream Big 2026 printable wall art
+# Free printables by star-runner1
 
-Printable wall art by star-runner1, published 18 December 2026 (updated 21 December 2026).
+Free printables, no payment needed.
 
-- Free sample (print-ready mini file, no payment needed): https://star-runner1.github.io/star-runner1/wall-art/free-sample-dream-big-2026.html
-- Dream Big 2026 Poster, SVG file for download, AUD 5.00: https://star-runner1.github.io/star-runner1/wall-art/poster-dream-big-2026.html
-- All wall-art pages: https://star-runner1.github.io/star-runner1/wall-art/index.html
+- Free 2027 Year Goals printable: https://star-runner1.github.io/star-runner1/printables/free-sample-2027-year-goals.html
+- Free 2027 Monthly Goals printable (SVG, 1200 x 1600): https://star-runner1.github.io/star-runner1/printables/monthly-goals-2027.svg
+- All free printables: https://star-runner1.github.io/star-runner1/printables/index.html
 
-Printing instructions are on the product page. Contact: runnerself21@gmail.com
+Nothing is for sale in this repo at the moment. Paid downloads will be listed here only once they are live and tested.
+
+Contact: runnerself21@gmail.com
